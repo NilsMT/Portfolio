@@ -37,7 +37,7 @@
             <p>
                 Medok est une application de suivi de traitement
                 médicamenteux.<br />
-                Cette application a été réalisé dans le cadre d'un SAE (Projet
+                Cette application a été réalisée dans le cadre d'un SAE (Projet
                 de validation d'un semestre), en groupe de 5.<br />
                 <a
                     target="_blank"
@@ -65,9 +65,9 @@
             <p>
                 Le projet a été réalisé avec la méthode SCRUM, donc avec un
                 principe de Sprint (= Un jalon).<br />
-                Un PDF avec des médicaments et de leurs interactions provenant
-                de l'ANSM a été particulièrement difficile à transformer en base
-                de données.<br />L'application a été développée avec
+                Un PDF avec des médicaments et leurs interactions provenant de
+                l'ANSM a été particulièrement difficile à transformer en base de
+                données.<br />L'application a été développée avec
                 <a
                     target="_blank"
                     title="Nouvel onglet - Android Compose"
