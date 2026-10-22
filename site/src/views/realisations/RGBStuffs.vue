@@ -64,8 +64,8 @@
             <p>J'ai utilisé de l'HTML, du CSS et du JavaScript.<br /></p>
         </section>
 
-        <section id="images">
-            <TitreSection titre="Quelques images" />
+        <section id="visuels">
+            <TitreSection titre="Quelques visuels" />
 
             <div id="cont">
                 <Img

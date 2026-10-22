@@ -82,8 +82,8 @@
             </p>
         </section>
 
-        <section id="images">
-            <TitreSection titre="Quelques images" />
+        <section id="visuels">
+            <TitreSection titre="Quelques visuels" />
 
             <div id="cont">
                 <Img
