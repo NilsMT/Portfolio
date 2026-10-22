@@ -91,14 +91,6 @@
             </a>
             <img alt="" src="../../assets/img/Passions/cosplay.png" />
         </p>
-
-        <h2>Les LEGO®</h2>
-
-        <p>
-            Comme j'aime créer, les Legos sont un moyen parfait pour exprimer
-            les idées que j'ai en tête et leur donner vie.<br />
-            <img alt="" src="../../assets/img/Passions/lego.png" />
-        </p>
     </div>
 </template>
 
