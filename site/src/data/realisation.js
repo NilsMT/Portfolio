@@ -172,7 +172,7 @@ export const realData = {
                 "Pickomino",
                 "TicTacToe",
             ],
-            web: [
+            app: [
                 "ChasseAuTresor",
                 "EclExt",
                 "NewsRadar",
@@ -182,11 +182,12 @@ export const realData = {
                 "AnimeList",
                 "TraducteurKumarite",
                 "Portfolio",
+                "Medok",
             ],
             other: [
                 "PeriodicEncryption",
                 "Catificator",
-                "Medok",
+
                 "Automate",
                 "24HMapping2025",
                 "DerniereMise",
@@ -196,7 +197,7 @@ export const realData = {
             ],
         },
         names: {
-            web: "Applications web",
+            app: "Applications",
             game: "Jeux-vidéos",
             other: "Autres Réalisations",
         },

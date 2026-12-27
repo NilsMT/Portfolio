@@ -4,12 +4,15 @@
         <p>
             Bonjour, je m'appelle <strong>Nils Moreau--Thomas</strong> et j'ai
             {{ age }} ans.<br />
-            Développeur web passionné, je suis actuellement étudiant en cursus
-            Ingénieur IMAC à l'ESIEE Paris.<br />
-            Originaire de la région Nantaise, je m'intéresse particulièrement au
-            développement web.<br />
-            Je suis toujours prêt à relever de nouveaux défis et à travailler
-            sur des projets innovants.
+            Développeur passionné, je suis actuellement élève ingénieur à
+            l'ESIEE Paris.<br />
+            Originaire de la région nantaise, je m'intéresse particulièrement à
+            la conception et au développement de logiciels, aux architectures
+            logicielles, aux technologies web ainsi qu'aux évolutions
+            technologiques dans le domaine de l'informatique.<br />
+            J'apprécie les projets techniques stimulants qui me permettent
+            d'apprendre, de développer mes compétences et de relever de nouveaux
+            défis.
         </p>
 
         <a
@@ -24,7 +27,8 @@
             </span>
         </a>
 
-        <div id="alt_cv_links">
+        <!--NOTE: CV Belge -->
+        <!-- <div id="alt_cv_links">
             <a
                 target="_blank"
                 :href="getCVBe()"
@@ -34,7 +38,7 @@
             >
                 Version Belge
             </a>
-        </div>
+        </div> -->
 
         <div id="grid">
             <div>

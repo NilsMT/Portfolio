@@ -1,15 +1,13 @@
 <template>
     <div id="skill">
-        <div id="titre">
-            {{ titre }}
-        </div>
+        <div id="titre" v-html="titre"></div>
         <img :src="getImageUrl(imgName)" id="img" alt="" />
     </div>
 </template>
 
 <style scoped>
 #skill {
-    width: 100px;
+    width: 120px;
     aspect-ratio: 1/1;
 
     display: flex;

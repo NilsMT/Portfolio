@@ -23,7 +23,8 @@ export default {
                 "python",
                 "kotlin",
                 "lua",
-                "luau",
+                // NOTE: commented skill
+                // "luau",
                 "csharp",
                 "cpp",
                 "cmake",
@@ -37,7 +38,8 @@ export default {
                 "jetbrains",
                 "android_studio",
                 "docker",
-                "wireshark",
+                // NOTE: commented skill
+                // "wireshark",
                 "godot",
                 "blender",
                 "unity",
@@ -64,7 +66,7 @@ export default {
         },
         en: {
             imgName: "lang/english.png",
-            titre: "Niveau B2",
+            titre: "Niveau B2<br><sub>TOEIC: 930/990</sub>",
         },
         es: {
             imgName: "lang/español.png",
@@ -132,10 +134,11 @@ export default {
             imgName: "prog_lang/lua.png",
             titre: "Lua",
         },
-        luau: {
-            imgName: "prog_lang/luau.png",
-            titre: "Luau",
-        },
+        // NOTE: commented skill
+        // luau: {
+        //     imgName: "prog_lang/luau.png",
+        //     titre: "Luau",
+        // },
         csharp: {
             imgName: "prog_lang/csharp.png",
             titre: "C#",
@@ -182,10 +185,11 @@ export default {
             imgName: "tool/docker.webp",
             titre: "Docker",
         },
-        wireshark: {
-            imgName: "tool/wireshark.png",
-            titre: "Wireshark",
-        },
+        // NOTE: commented skill
+        // wireshark: {
+        //     imgName: "tool/wireshark.png",
+        //     titre: "Wireshark",
+        // },
         godot: {
             imgName: "tool/godot.svg",
             titre: "Godot",

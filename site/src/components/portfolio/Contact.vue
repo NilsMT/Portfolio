@@ -65,8 +65,8 @@
                 </span>
                 CV (Fr)
             </a>
-
-            <a
+            <!--NOTE: CV Belge -->
+            <!-- <a
                 class="btn btn-primary"
                 target="_blank"
                 title="Voir mon CV (Version Belge)"
@@ -78,7 +78,7 @@
                     description
                 </span>
                 CV (Be)
-            </a>
+            </a> -->
         </div>
     </div>
 </template>

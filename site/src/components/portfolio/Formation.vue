@@ -9,10 +9,11 @@
                 sous_titre="Image Multimédia Audiovisuel Communication"
             >
                 <p>
-                    Le cursus Ingénieur IMAC me permettra de continuer le
-                    développement web tout en acquérant des compétences
-                    créatives en audiovisuel, 3D, photographie, image,
-                    multimédia.
+                    Le cursus Ingénieur IMAC me permet de renforcer mes
+                    compétences en développement logiciel notamment Full Stack
+                    tout en développant une approche pluridisciplinaire
+                    intégrant l'UI/UX, le multimédia interactif et les
+                    technologies créatives.
                 </p>
             </Chronologie>
 
@@ -22,12 +23,12 @@
                 sous_titre="Parcours Conception, Développement et Validation d'Applications"
             >
                 <p>
-                    Le BUT m'a permis de confirmer mon orientation vers le
-                    développement web et m'a appris beaucoup sur le
-                    développement d'applications web et mobiles, l'architecture
-                    réseaux, et la sécurité informatique. <br />
-                    Cette formation m'a également offert l'opportunité de
-                    découvrir le monde de l'entreprise grâce à 2 stages.
+                    Le BUT Informatique m'a apporté des compétences en
+                    développement logiciel, conception d'applications, bases de
+                    données, réseaux et sécurité informatique. Les projets
+                    réalisés et les deux stages effectués ont confirmé mon
+                    intérêt pour la conception et le développement
+                    d'applications, notamment dans le domaine du Full Stack.
                 </p>
             </Chronologie>
 

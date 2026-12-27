@@ -7,12 +7,12 @@
         <div id="metiers" class="fake_p">
             J'envisage de travailler en tant que :
             <ul>
+                <li>Ingénieur logiciel</li>
+
+                <li>Développeur Web Full-Stack</li>
                 <li>Développeur Web Front-End</li>
                 <li>Développeur Web Back-End</li>
-                <li>Développeur Web Full-Stack</li>
-                <li>Développeur de jeux vidéo</li>
-                <li>Intégrateur Web</li>
-                <li>Designer Web</li>
+                <li>Développeur d'applications Web et mobiles</li>
             </ul>
         </div>
 
@@ -26,10 +26,14 @@
         <h2>Projet de vie</h2>
 
         <p>
-            À l'avenir, je me vois évoluer en tant que développeur, avec une
-            préférence pour le développement Web.<br />
-            Je suis toutefois ouvert à des opportunités dans d'autres
-            secteurs.<br />
+            À l'avenir, je souhaite évoluer en tant qu'ingénieur logiciel ou
+            développeur Full Stack, en participant à la conception et au
+            développement d'applications variées. Fort de mon expérience dans le
+            développement web, je souhaite également explorer d'autres domaines
+            du logiciel.<br />
+            Je souhaite m'investir dans des projets techniques stimulants qui me
+            permettront de progresser, de développer mes compétences et de
+            relever de nouveaux défis.<br />
             Je me projette avec une famille et un revenu me permettant de vivre
             confortablement.<br />
             Je souhaite occuper un poste où je pourrai utiliser divers logiciels
